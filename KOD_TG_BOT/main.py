@@ -1,10 +1,10 @@
-from telegram.ext import Application, MessageHandler, CommandHandler, filters
+from telegram.ext import Application, MessageHandler, CommandHandler, filters 
 from telegram import ReplyKeyboardMarkup
-from PERSONAL_DATA import TOKEN
-from database import *
-from exercise_types import EXERCISES
-from statistic import *
-from keyboard import *
+from PERSONAL_DATA import TOKEN # тут находится токен для бота (Его не выложил)
+from database import * # SQlite3 запросы к БД
+from exercise_types import EXERCISES # Словари с упражнениями
+from statistic import * # генерация графиков
+from keyboard import * # клавиатуры для пользователя
 import os
 
 # ------------------------- словари для работы бота -------------
